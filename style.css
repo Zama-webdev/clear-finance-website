@@ -1,0 +1,76 @@
+* {
+    margin:0;
+    padding: 0;
+}
+body {
+    background-color: white;
+    align-items: center;
+    padding: 10%;
+}
+p {
+    color: darkblue;
+    font-family: sans-serif;
+    margin-bottom:2%;
+}
+h1 {
+    font-family: sans-serif;
+    margin-top: 2%;
+}
+.black {
+    background-color: black;
+    min-height: 1px;
+    margin-top: 2%;
+}
+label {
+    display: inline-block;
+    align-self: center;
+}
+#calculate-btn {
+    cursor: pointer;
+    border: solid darkgrey;
+    align-self: center;
+}
+#result {
+    align-items: center;
+    color: black;
+    align-self: center;
+    margin-top: 5%;
+}
+.banner {
+    height: 250px;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+h2 {
+    padding: 10px;
+    color: white;
+    font-family: sans-serif;
+}
+.black-font {
+    font-family: sans-serif;
+    color: black;
+    padding: 10px;
+}
+.investing-banner {
+    background-color: darkcyan;
+    border: solid darkcyan;
+    margin-top: 3%;
+}
+.main-container {
+    background-color:whitesmoke;
+    padding: 10px;
+    margin-top: 6%;
+    display: flex;
+    flex-direction: column;
+}
+.big-border {
+    display: flex;
+    flex-direction: column;
+}
+.big-border input {
+    width: 100%;
+    border: solid darkgrey;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
